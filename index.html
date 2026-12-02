@@ -1,79 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-
+    <meta name="description" content="Guia visual sobre magias, armas e amuletos de Hollow Knight.">
+    <title>Wiki de Hallownest | Hollow Knight</title>
     <link rel="stylesheet" href="Blog1.css">
 </head>
-
 <body>
-    <center>
-        <div id="div1">
-            <dd>
-            <h1><b>Blog - Mestre do vazio (Hollow Knight)</b></h1>
-            <h3>Como você quer apre jogar</h3>
-            <button type="#"><a href="Magias.html">Magias </a></button> <button type="#"><a
-                    href="Ferrão.html">Ferrão</a></button> <button type="#"><a href="Amuleto.html">Amuletos</a></button>
-                </dd>
+    <header class="hero">
+        <nav class="navigation" aria-label="Navegacao principal">
+            <a class="brand" href="index.html">Hallownest</a>
+            <div class="nav-links">
+                <a href="Magias.html">Magias</a>
+                <a href="Ferrão.html">Armas</a>
+                <a href="Amuleto.html">Amuletos</a>
+            </div>
+        </nav>
+        <div class="hero-content">
+            <p class="eyebrow">Guia do jogador</p>
+            <h1>O reino esquecido aguarda</h1>
+            <p>Explore as criaturas, habilidades e segredos de Hallownest.</p>
+            <a class="button" href="#historia">Começar a jornada</a>
         </div>
-    </center>
-    <br>
-    <br>
-    <br>
-    <br>
-    <div id="div2">
-       <dd>
-        <p><b>Historia:</b></p>
-        <h4><b>O Mundo de Hallownest:</b></h4>
-        <p>Hallownest era um próspero reino, habitado por insetos de diversas espécies. No entanto, o reino caiu em
-            ruínas devido a uma infecção misteriosa que se espalhou, transformando seus habitantes em criaturas hostis.
-        </p>
-    </dd>
-        <br>
-    </div>
-        <img id="img1"
-            src="data:image/jpeg;base64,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"
-            height="300" width="1000">
-        <br>
-        <br>
-        <div id="div3">
-            <dd>
-            <h4><b>O Cavaleiro:</b></h4>
-            <p> jogador controla um cavaleiro sem nome que chega a Hallownest em busca de respostas. Com uma lâmina chamada "Ferrão", ele explora as áreas do reino, enfrentando inimigos e encontrando aliados, enquanto busca entender o que aconteceu.</p>
-        </dd>
-        </div>
-        <br>
-        <center>
-        <div id="div4">
-            <img src="https://static.wikia.nocookie.net/hollowknight/images/4/47/The_Knight_Idle.png/revision/latest?cb=20230729215840&path-prefix=pt"
-            height="200" width="200">
-        </div>
-        </center>
-        <br>
-        <div id="div5">
-          <dd>
-            <h4><b>O Irmão mais velho o Hollow Knight:</b></h4>
-            <p> O cavaleiro descobre que a infecção está ligada a uma entidade chamada "Radiance", uma força antiga que representa a luz e que foi selada dentro do "Hollow Knight", um ser criado para conter essa força. O Hollow Knight é uma figura trágica, que carrega o peso de um sacrifício..</p>
-        </dd>
-        </div>
-        <br>
-    <center>
-        <div id="div6">
-        <img src="https://static.wikia.nocookie.net/hollowknight/images/7/74/Hollow_Knight.png/revision/latest?cb=20200623001529&path-prefix=pt"
-            height="200" width="200">
-    </div>
-</center>
-<br>
-<div id="div7">
-    <dd>
-    <h4><b>O Conflito Final  & Tema:</b></h4>
-    <p> O jogo culmina em uma batalha contra o Hollow Knight. Dependendo das escolhas e ações do jogador, o final pode variar. O cavaleiro pode se tornar o novo guardião da infecção ou se libertar dela, levando a diferentes desfechos para Hallownest.<Br>A história explora temas de sacrifício, identidade e redenção, deixando muitas perguntas abertas sobre a natureza do poder e o que significa ser "vazio" ou "hollow".</p>
-    </dd>
-</div>
-<br>
-</body>
+    </header>
 
+    <main>
+        <section class="section" id="historia">
+            <p class="eyebrow">A história</p>
+            <h2>O mundo de Hallownest</h2>
+            <div class="story-grid">
+                <article class="text-card">
+                    <h3>Um reino em ruínas</h3>
+                    <p>Hallownest foi um poderoso reino de insetos, mas entrou em decadência depois que uma antiga luz, a Radiância, voltou a infectar os sonhos de seus habitantes.</p>
+                </article>
+                <article class="text-card">
+                    <h3>O Cavaleiro</h3>
+                    <p>Sem nome e sem lembranças, o jogador chega ao reino com um Ferrão e a missão de descobrir a verdade por trás da Infecção.</p>
+                </article>
+                <article class="text-card">
+                    <h3>O preço do selo</h3>
+                    <p>O Hollow Knight foi criado para conter a Radiância. Em vez de resistir, ele acabou enfraquecido pelas lembranças, permitindo que a Infecção se espalhasse.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section map-section">
+            <p class="eyebrow">Mapa do reino</p>
+            <h2>Hallownest</h2>
+            <img class="hallownest-map" src="assets/mapa-hallownest.png" alt="Mapa ilustrado de Hallownest">
+        </section>
+
+        <section class="section split">
+            <div>
+                <p class="eyebrow">Explore</p>
+                <h2>Conheça suas ferramentas</h2>
+                <p>Os três elementos abaixo são essenciais para enfrentar os perigos de Hallownest.</p>
+            </div>
+            <div class="category-grid">
+                <a class="category-card" href="Magias.html">
+                    <span class="category-icon">M</span>
+                    <h3>Magias</h3>
+                    <p>Dano, custo de ALMA e upgrades.</p>
+                </a>
+                <a class="category-card" href="Ferrão.html">
+                    <span class="category-icon">F</span>
+                    <h3>Armas</h3>
+                    <p>Evoluções do Ferrão e Artes do Ferrão.</p>
+                </a>
+                <a class="category-card" href="Amuleto.html">
+                    <span class="category-icon">A</span>
+                    <h3>Amuletos</h3>
+                    <p>Melhorias de combate e exploração.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Guia não oficial de Hollow Knight</p>
+    </footer>
+</body>
 </html>

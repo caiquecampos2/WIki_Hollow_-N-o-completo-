@@ -1,55 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Magias | Hallownest</title>
     <link rel="stylesheet" href="Blog2.css">
 </head>
 <body>
-   
-    <button type="#"><a href="index.html">Voltar</a></button>
-    <br>
-    <br>
-    <div id="div1">
-    <img src="data:image/jpeg;base64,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"
-            height="750" width="1000">
+    <header class="subpage-header">
+        <nav class="navigation">
+            <a class="brand" href="index.html">Hallownest</a>
+            <a class="back-link" href="index.html">Voltar ao início</a>
+        </nav>
+        <div>
+            <p class="eyebrow">Habilidades</p>
+            <h1>Magias</h1>
         </div>
-        <br>
-        <br>
-       
-        <div id="div2">
-            <dd>
-            <h2><b>Espectros Uivantes (Howling Wraiths)</b></h2>
-            <p><b>Dano Básico:</b> 30</p>
-            <p><b>Dano Melhorado:</b> 45 (com a habilidade "Greater Howling Wraiths")</p>
-            <p><b>Descrição:</b> O Cavaleiro emite um ataque de energia que causa dano a inimigos em linha reta. É uma das primeiras magias que você obtém e é útil para atacar inimigos de longe.</p>
-        </dd>
-        </div>
-        <img src="https://static.wikia.nocookie.net/hollowknight/images/e/ef/Icon_HK_Shade_Soul.png/revision/latest?cb=20230730142840&path-prefix=pt"
-        height="200" width="200">
-        <br>
-        
-        <div id="div3">
-            <dd>
-            <h2><b>Espirito vingativo (Abyss Shriek)</b></h2>
-            <p><b>Dano Básico:</b> 50</p>
-            <p><b>Dano Melhorado:</b> 70 (com a habilidade "Greater Abyss Shriek")</p>
-            <p><b>Descrição:</b> Uma versão mais poderosa dos Espectros Uivantes, o Abyss Shriek também envia uma onda de energia, mas com maior alcance e dano. É desbloqueada após obter a habilidade no Abismo.</p>
-        </dd>
-        </div>
-        <img src="https://static.wikia.nocookie.net/hollowknight/images/1/16/Icon_HK_Howling_Wraiths.png/revision/latest?cb=20170802192612&path-prefix=pt"
-        height="200" width="200">
-        <br>
-        <div id="div4">
-            <dd>
-            <h2><b>Escuridão Descente (Desolate Dive)</b></h2>
-            <p><b>Dano Básico:</b> 60</p>
-            <p><b>Dano Melhorado:</b> 75 (com a habilidade "Descending Dark")</p>
-            <p><b>Descrição:</b> O Cavaleiro se lança para baixo, causando dano a todos os inimigos que atingir durante a queda. Além disso, pode quebrar superfícies específicas, permitindo o acesso a áreas ocultas ou segredos. A versão melhorada, "Descending Dark", aumenta o dano e adiciona uma explosão de energia ao impacto, causando dano adicional a inimigos próximos.</p>
-        </dd>
-        </div>
-        <img src="https://static.wikia.nocookie.net/hollowknight/images/4/46/Descending_Dark_Icon.png/revision/latest?cb=20170802193503&path-prefix=pt"
-        height="200" width="200">
+    </header>
+
+    <main class="content">
+        <section class="intro">
+            <p>Toda magia consome <strong>33 ALMA</strong>. Poderosas, elas são especialmente úteis para atingir inimigos à distância ou quebrar a defesa de chefes.</p>
+        </section>
+
+        <section class="cards-grid">
+            <article class="item-card">
+                <div class="item-symbol">VS</div>
+                <h2>Espírito Vingativo</h2>
+                <p class="location">Local: Ermos Fúngicos</p>
+                <dl><dt>Dano base</dt><dd>15</dd><dt>Upgrade</dt><dd>Espírito Sombrio — 20</dd></dl>
+                <p>Dispara uma energia vertical que atravessa os inimigos à frente.</p>
+            </article>
+            <article class="item-card">
+                <div class="item-symbol">SS</div>
+                <h2>Espírito Sombrio</h2>
+                <p class="location">Local: Jardim da Rainha</p>
+                <dl><dt>Dano por acerto</dt><dd>20</dd><dt>Característica</dt><dd>Atravessa inimigos</dd></dl>
+                <p>Versão aprimorada do Espírito Vingativo. Voa mais rápido e causa mais dano.</p>
+            </article>
+            <article class="item-card">
+                <div class="item-symbol">HW</div>
+                <h2>Espectros Uivantes</h2>
+                <p class="location">Local: Ermos Fúngicos</p>
+                <dl><dt>Dano por acerto</dt><dd>13</dd><dt>Upgrade</dt><dd>Grito do Abismo — 20</dd></dl>
+                <p>Libera ondas ascendentes de energia em uma área larga acima do Cavaleiro.</p>
+            </article>
+            <article class="item-card">
+                <div class="item-symbol">AS</div>
+                <h2>Grito do Abismo</h2>
+                <p class="location">Local: Abismo</p>
+                <dl><dt>Dano por acerto</dt><dd>20</dd><dt>Área</dt><dd>Grande, ao redor do Cavaleiro</dd></dl>
+                <p>Versão mais forte dos Espectros Uivantes, com maior alcance e dano.</p>
+            </article>
+            <article class="item-card">
+                <div class="item-symbol">DD</div>
+                <h2>Mergulho Descendente</h2>
+                <p class="location">Local: Cidade das Lágrimas</p>
+                <dl><dt>Dano base</dt><dd>15</dd><dt>Upgrade</dt><dd>Trevas Descendentes — 20</dd></dl>
+                <p>Mergulha no chão e quebra superfícies quebráveis. Também cria uma explosão curta.</p>
+            </article>
+            <article class="item-card">
+                <div class="item-symbol">DA</div>
+                <h2>Trevas Descendentes</h2>
+                <p class="location">Local: Bacia Antiga</p>
+                <dl><dt>Dano base</dt><dd>20</dd><dt>Bônus</dt><dd>Maior tamanho e invencibilidade</dd></dl>
+                <p>Versão aprimorada do mergulho, com impacto mais amplo e proteção durante a queda.</p>
+            </article>
+        </section>
+    </main>
 </body>
 </html>

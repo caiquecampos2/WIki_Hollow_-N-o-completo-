@@ -1,9 +1,1 @@
-body{
-    background-color: black;
-   }
-   button{
-    color:rgb(0, 0, 0);
-    background-color: rgb(182, 194, 230);
-    box-shadow: 2px 2px 2px rgb(61, 166, 231);
-    border: 2px solid rgb(0, 0, 0);
-   }
+@import url("Blog1.css");
